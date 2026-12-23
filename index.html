@@ -25,7 +25,9 @@ header{margin-bottom:80px}
 header>a{font-size:24px;letter-spacing:-.02em;text-decoration:none}
 header p{margin:6px 0 0;color:var(--mid)}
 header p a{color:var(--ink)}
-.social{display:flex;gap:20px}
+.intro p{margin:16px 0 0}
+main:has(article.on) .intro{display:none} /* intro shows on the front page only */
+header .social{display:flex;gap:20px;margin-top:20px}
 
 ul.posts{list-style:none;margin:0;padding:0}
 ul.posts li{border-bottom:1px solid var(--hair)}
@@ -56,7 +58,10 @@ article,#home{display:none}
 
 <header>
   <a href="#">Teo Rizvanovic</a>
-  <p>Building <a class="link" href="https://cotarobotics.com">Cota Robotics</a>.</p>
+  <div class="intro">
+    <p>Co-founder of <a class="link" href="https://cotarobotics.com">Cota Robotics</a>, CEO. We develop and deploy robots for retail store automation. The goal is end-to-end automation, so humans do not need to do the backbreaking work that is today a necessary part of retail. Tech fan. Car guy. Longtime admirer of great design, mediocre designer.</p>
+    <p>Previously worked at DoorDash/Wolt with autonomous operations. Before that co-founded Aerit.</p>
+  </div>
   <p class="social"><a class="link" href="https://x.com/teorizvanovic">X</a><a class="link" href="https://www.linkedin.com/in/teo-rizvanovic/">LinkedIn</a></p>
 </header>
 
